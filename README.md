@@ -1,9 +1,10 @@
 # WatchWise
  
 # Group Details
+* Daksh Yadav - 21BCS2200
 * Jayesh Vagh - 21BCS2321
 * Aditya Mohan Mishra - 21BCS2167
-* Daksh Yadav - 21BCS2200
+
 
 
 The WatchWise project repository hosts a web app for personalized movie and TV show recommendations, enabling user collaboration on its development. It aims to simplify entertainment choices based on user preferences and viewing history.
